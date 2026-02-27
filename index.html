@@ -1,0 +1,351 @@
+﻿<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعہ انوار العلوم قاسمیہ للبنات - ایڈمن پینل</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-text">جامعہ انوار العلوم</span>
+                    <span class="logo-subtext">قاسمیہ للبنات</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-menu">
+                <ul>
+                    <li class="active" onclick="openPage('home', this)">
+                        <span class="icon">🏠</span>
+                        <span class="text">صفحہ اول</span>
+                    </li>
+                    <li onclick="openPage('about', this)">
+                        <span class="icon">📖</span>
+                        <span class="text">ہمارے بارے میں</span>
+                    </li>
+                    <li onclick="openPage('courses', this)">
+                        <span class="icon">📚</span>
+                        <span class="text">نصاب و کورسز</span>
+                    </li>
+                    <li onclick="openPage('books', this)">
+                        <span class="icon">📗</span>
+                        <span class="text">آن لائن کتب خانہ</span>
+                    </li>
+                    <li onclick="openPage('gallery', this)">
+                        <span class="icon">🖼️</span>
+                        <span class="text">تصویری گیلری</span>
+                    </li>
+                    <li onclick="openPage('admission', this)">
+                        <span class="icon">📝</span>
+                        <span class="text">آن لائن داخلہ</span>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>ایڈمن پینل © 2026</p>
+                <p class="author"><strong>حضرت مولانا محمد اسحاق لغاری</strong></p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-bar">
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+                <div class="contact-info">رابطہ: 0333-3599706</div>
+                <button class="mobile-toggle" onclick="toggleSidebar()">☰</button>
+            </header>
+
+            <div class="content-wrapper">
+
+                <!-- Home Page -->
+                <section id="home" class="page active">
+                    <div class="hero-card fade-in">
+                        <div class="hero-carousel" id="heroCarousel">
+                            <div class="hero-slide active" style="background-image: url('hero_bg.jpg')"></div>
+                            <div class="hero-slide"
+                                style="background-image: url('https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=1920&q=80')">
+                            </div>
+                            <div class="hero-slide"
+                                style="background-image: url('https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=1920&q=80')">
+                            </div>
+                        </div>
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <div class="ornament">✨</div>
+                            <h1>جامعہ انوار العلوم قاسمیہ للبنات</h1>
+                            <p class="tagline">خواتین اور بچیوں کی دینی و اخلاقی تربیت کے لیے ایک مستند اور جدید اسلامی
+                                درسگاہ</p>
+                            <div class="founder-badge">بانی و مہتمم: <strong>حضرت مولانا محمد اسحاق لغاری</strong></div>
+                        </div>
+                        <div class="cta-group">
+                            <button class="btn btn-primary" onclick="openPage('admission')">آج ہی داخلہ حاصل
+                                کریں</button>
+                            <button class="btn btn-outline" onclick="openPage('about')">مزید جانیں</button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="verse-section fade-in">
+                <h2 class="arabic">وَقُل رَّبِّ زِدْنِي عِلْمًا</h2>
+                <p class="translation">"اور کہیے، اے میرے رب! میرے علم میں اضافہ فرما۔"</p>
+            </div>
+
+            <div class="quick-stats">
+                <div class="stat-card">
+                    <span class="stat-icon">🎓</span>
+                    <h3>مستند عالمات</h3>
+                    <p>تجربہ کار معلمات کی زیر نگرانی</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">💻</span>
+                    <h3>آن لائن سہولت</h3>
+                    <p>گھر بیٹھے حصولِ علم</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">✨</span>
+                    <h3>اخلاقی تربیت</h3>
+                    <p>کردار سازی پر خصوصی توجہ</p>
+                </div>
+            </div>
+            </section>
+
+            <!-- About Page -->
+            <section id="about" class="page">
+                <div class="section-container fade-in">
+                    <h2 class="section-title">ہمارے بارے میں</h2>
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p><strong>جامعہ انوار العلوم قاسمیہ للبنات</strong> محض ایک تعلیمی ادارہ نہیں، بلکہ علم و
+                                عمل، اخلاقیات اور روایات کا ایک درخشاں مینار ہے۔ اس عظیم درسگاہ کا قیام خالصتاً بچیوں
+                                اور خواتین کی دینی، اخلاقی اور روحانی تربیت کے عظیم مقصد کے تحت عمل میں لایا گیا ہے۔ ہم
+                                ایک ایسے نظامِ تعلیم پر پختہ یقین رکھتے ہیں جو عصری تقاضوں کے ساتھ اسلامی اقدار کی
+                                بھرپور ترجمانی کرے۔</p>
+                            <p>ہمارا نصب العین معاشرے میں ایسی باشعور، باعمل اور باکردار عالمہ خواتین تیار کرنا ہے جو نہ
+                                صرف اپنے گھروں کو اسلامی سانچے میں ڈھالیں بلکہ آنے والی نسلوں کی بہترین تربیت کی ضامن بن
+                                سکیں۔ کیونکہ ایک پُر اعتماد اور تعلیم یافتہ خاتون ہی ایک مثالی معاشرے کی مضبوط بنیاد
+                                رکھتی ہے۔</p>
+                            <p>اس باوقار جامعہ کی بنیاد <strong>حضرت مولانا محمد اسحاق لغاری</strong> صاحب نے رکھی ہے۔
+                                یہ ادارہ ان کی دلی خواہش، مخلصانہ وژن اور دن رات کی انتھک محنت کا خوبصورت ثمر ہے۔ آج
+                                انہی کی بدولت خواتین کے لیے مدرسے کی محفوظ چار دیواری سے لے کر گھر کی دہلیز تک، علمِ دین
+                                سیکھنے کا ایک انتہائی محفوظ، جدید اور پروقار نظام موجود ہے تاکہ کوئی بھی خاتون نورِ علم
+                                سے محروم نہ رہے۔</p>
+
+                            <div class="features-list">
+                                <h3>ہماری خصوصیات:</h3>
+                                <ul>
+                                    <li>خواتین کے لیے مکمل محفوظ اور پردہ دار ماحول۔</li>
+                                    <li>روایتی تعلیم (درسِ نظامی) اور جدید ٹیکنالوجی کا امتزاج۔</li>
+                                    <li>مستند عالمات اور معلمات کے زیر سایہ تربیت۔</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="about-image">
+                            <!-- Image will be generated -->
+                            <img src="about_madrasa.jpg" alt="Madrasa Environment" class="img-fluid rounded shadow">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Courses Page -->
+            <section id="courses" class="page">
+                <div class="section-container fade-in">
+                    <h2 class="section-title">ہمارے تعلیمی پروگرامز</h2>
+                    <div class="courses-grid">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <span class="course-icon">📜</span>
+                                <h3>مکمل عالمہ کورس</h3>
+                            </div>
+                            <p>6 سالہ مکمل مستند کورس (درس نظامی) جس میں قرآن، حدیث، فقہ اور عربی گرامر کی اعلیٰ
+                                تعلیم دی جاتی ہے۔</p>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-header">
+                                <span class="course-icon">📖</span>
+                                <h3>حفظ و ناظرہ قرآن</h3>
+                            </div>
+                            <p>تجوید و قراءت کے اصولوں کے ساتھ بچیوں کے لیے قرآن پاک ناظرہ پڑھنے اور حفظ کرنے کی
+                                بہترین سہولت۔</p>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-header">
+                                <span class="course-icon">🧕</span>
+                                <h3>خواتین کا تربیتی کورس</h3>
+                            </div>
+                            <p>بڑی عمر کی خواتین کے لیے خصوصی کورس جس میں عقائد، نماز اور روزمرہ کے شرعی مسائل
+                                سکھائے جاتے ہیں۔</p>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-header">
+                                <span class="course-icon">🌐</span>
+                                <h3>آن لائن کلاسز</h3>
+                            </div>
+                            <p>وہ طالبات جو مدرسہ نہیں آ سکتیں، وہ گھر بیٹھے انٹرنیٹ کے ذریعے علمِ دین اور کورسز
+                                سیکھ سکتی ہیں۔</p>
+                        </div>
+                        <div class="course-card featured">
+                            <div class="course-header">
+                                <span class="course-icon">🗣️</span>
+                                <h3>عربی بول چال</h3>
+                            </div>
+                            <p>روزمرہ گفتگو کے لیے عربی زبان بولنے اور سمجھنے کا جدید کورس، تاکہ قرآن و حدیث کو براہ
+                                راست سمجھا جا سکے۔</p>
+                        </div>
+                        <div class="course-card featured">
+                            <div class="course-header">
+                                <span class="course-icon">✒️</span>
+                                <h3>اسلامی خطاطی</h3>
+                            </div>
+                            <p>عربی حروف کی بناوٹ، کیلی گرافی اور خوبصورت اسلامی فنِ خطاطی سیکھنے کا خصوصی اور پرکشش
+                                کورس۔</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Books Page -->
+            <section id="books" class="page">
+                <div class="section-container fade-in">
+                    <h2 class="section-title">آن لائن کتب خانہ</h2>
+
+                    <div class="library-category">
+                        <h3 class="category-header">📗 عربی کتب</h3>
+                        <div class="books-grid">
+                            <div class="book-item">
+                                <div class="book-cover"><img
+                                        src="https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=400&q=80"
+                                        alt="Al-Quran"></div>
+                                <h4>القرآن الكريم</h4>
+                                <p>عربی متن</p>
+                                <button class="btn btn-sm btn-primary">مطالعہ کریں</button>
+                            </div>
+                            <div class="book-item">
+                                <div class="book-cover"><img
+                                        src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=400&q=80"
+                                        alt="Sahih Bukhari"></div>
+                                <h4>صحيح البخاري</h4>
+                                <p>حدیث مبارکہ</p>
+                                <button class="btn btn-sm btn-primary">مطالعہ کریں</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="library-category">
+                        <h3 class="category-header">📘 اردو کتب</h3>
+                        <div class="books-grid">
+                            <div class="book-item">
+                                <div class="book-cover"><img
+                                        src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=400&q=80"
+                                        alt="Behisti Zewar"></div>
+                                <h4>بہشتی زیور</h4>
+                                <p>مسائل و فقہ</p>
+                                <button class="btn btn-sm btn-primary">مطالعہ کریں</button>
+                            </div>
+                            <div class="book-item">
+                                <div class="book-cover"><img
+                                        src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=400&q=80"
+                                        alt="Seerat un Nabi"></div>
+                                <h4>سیرت النبی ﷺ</h4>
+                                <p>تاریخ و سیرت</p>
+                                <button class="btn btn-sm btn-primary">مطالعہ کریں</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery Page -->
+            <section id="gallery" class="page">
+                <div class="section-container fade-in">
+                    <h2 class="section-title">تصویری گیلری</h2>
+                    <div class="gallery-grid">
+                        <div class="gallery-item"><img src="gallery_1.jpg" alt="Islamic Art"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1610425712170-07bf6b3a0e69?auto=format&fit=crop&w=600&q=80"
+                                alt="Quran Study"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=600&q=80"
+                                alt="Madrasa Interior"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1440635541214-5d8f3ebc7080?auto=format&fit=crop&w=600&q=80"
+                                alt="Mosque"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1584042823675-01f600492196?auto=format&fit=crop&w=600&q=80"
+                                alt="Calligraphy"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=600&q=80"
+                                alt="Education"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Admission Page -->
+            <section id="admission" class="page">
+                <div class="section-container fade-in">
+                    <h2 class="section-title">آن لائن داخلہ فارم</h2>
+                    <div class="form-info">
+                        <p>داخلہ فارم پُر کریں، آپ کی درخواست براہ راست <strong>حضرت مولانا محمد اسحاق لغاری</strong> کو
+                            واٹس ایپ پر موصول ہوگی۔</p>
+                    </div>
+                    <form id="admissionForm" onsubmit="sendToWhatsApp(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="student_name">طالبہ کا نام</label>
+                                <input type="text" id="student_name" placeholder="نام درج کریں" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guardian_name">سرپرست کا نام</label>
+                                <input type="text" id="guardian_name" placeholder="سرپرست کا نام" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">واٹس ایپ نمبر</label>
+                                <input type="tel" id="phone" placeholder="03XXXXXXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="course">کورس کا انتخاب</label>
+                                <select id="course" required>
+                                    <option value="" disabled selected>کورس منتخب کریں</option>
+                                    <option value="مکمل عالمہ کورس">مکمل عالمہ کورس (درسِ نظامی)</option>
+                                    <option value="حفظ و ناظرہ">حفظ و ناظرہ قرآن پاک</option>
+                                    <option value="تربیتی کورس">خواتین کا تربیتی کورس</option>
+                                    <option value="عربی بول چال">عربی بول چال (Spoken Arabic)</option>
+                                    <option value="اسلامی خطاطی">اسلامی خطاطی (Calligraphy)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">مکمل پتہ</label>
+                            <textarea id="address" rows="3" placeholder="مستقل پتہ لکھیں" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">درخواست واٹس ایپ کریں</button>
+                    </form>
+                </div>
+    </div>
+    </section>
+
+    </div>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
